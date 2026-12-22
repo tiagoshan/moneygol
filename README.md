@@ -2,6 +2,8 @@
 
 Aplicación web que usa **machine learning** sobre datos de jugadores de fútbol (estilo FIFA) para estimar su valor de mercado, proyectar su evolución financiera y encontrar jugadores similares.
 
+![Ficha de un jugador con valoración y proyección](docs/screenshot.png)
+
 ## Funciones
 
 - **Valoración:** estima el valor justo de mercado y la posición táctica ideal a partir de las estadísticas del jugador.
