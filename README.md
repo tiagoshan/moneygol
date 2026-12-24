@@ -45,3 +45,14 @@ static/             # JS y CSS
 datos_limpios.csv   # Dataset limpio
 *.pkl               # Modelos entrenados
 ```
+
+## Pruebas
+
+Comprueban la carga de datos y modelos y las respuestas de la API. No miden la precisión de los modelos.
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+GitHub Actions las ejecuta en cada push.
