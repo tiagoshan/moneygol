@@ -56,3 +56,7 @@ pytest
 ```
 
 GitHub Actions las ejecuta en cada push.
+
+## Licencia
+
+[MIT](LICENSE). La licencia cubre el código; los datos e imágenes de jugadores pertenecen a sus fuentes y se rigen por sus propias condiciones.
